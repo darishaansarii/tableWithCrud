@@ -1,0 +1,74 @@
+{
+  "users": [
+    {
+      "id": "3697",
+      "name": "Salar Sikandar",
+      "username": "daredevil",
+      "email": "daredevil@gmail.com",
+      "phone": "0311-****"
+    },
+    {
+      "id": "387b",
+      "name": "Faris Ghazi",
+      "username": "judgeJuryOrJallad",
+      "email": "doNumberAdmi@gmail.com",
+      "phone": "420"
+    },
+    {
+      "id": "a136",
+      "name": "Jihan Sikandar",
+      "username": "MajorAhmed",
+      "email": "privateEmail@gmail.com",
+      "phone": "***********"
+    },
+    {
+      "id": "93ff",
+      "name": "Taaliya Murad",
+      "username": "Haalim",
+      "email": "halim@gmail.com",
+      "phone": "Q btaun??"
+    },
+    {
+      "id": "584c",
+      "name": "Haneen Yousuf",
+      "username": "hackerHaneen",
+      "email": "AamHaneen@gmail.com",
+      "phone": "999999999"
+    },
+    {
+      "id": "1e73",
+      "name": "Umar Hayat",
+      "username": "spUmar",
+      "email": "pesonWalaUmar@gmail.com",
+      "phone": "12345"
+    },
+    {
+      "id": "e84e",
+      "name": "Saadi Yousuf",
+      "username": "handsomeSaadi",
+      "email": "handsomeSaadi@gmail.com",
+      "phone": "76766665"
+    },
+    {
+      "id": "d929",
+      "name": "Mahir Fareed",
+      "username": "PsychopathWithDollars",
+      "email": "brownEyes@gmail.com",
+      "phone": "5555555"
+    },
+    {
+      "id": "15c7",
+      "name": "Zumar Yousuf",
+      "username": "prosecutorZumarYousuf",
+      "email": "saadiKiPhoppo@gmail.com",
+      "phone": "1234567"
+    },
+    {
+      "id": "eca9",
+      "name": "Haya Suleiman",
+      "username": "jahannum me jao",
+      "email": "jahannumMeJao@gmail.com",
+      "phone": "ARP ya Major Ahmed se poochlo, Jihan ko kia pta hoga,, hhhhh!"
+    }
+  ]
+}
